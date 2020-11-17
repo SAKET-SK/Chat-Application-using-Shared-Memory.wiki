@@ -101,7 +101,7 @@ Figure: - Working of the project in CLI mode. GUI will be added in further devel
 
 ***
 
-#CONCLUSION
+# CONCLUSION
 
 The report has discussed the development of a GUI Based Chat Application project (GUI to be added later). The main objective was to implement the concept of Shared Memory in the project in order to grasp its concept more clearly by the students. Also, another concept of Inter-Process communication was also used. Both of the objectives were met to the final as we, the students, understood the topic more thoroughly. By using the concept of Shared Memory, the application was able to perform as it was expected. The only thing we encountered in this project was GUI which we will be using the gtk library for implementing the GUI in the same project in later stages of development.
 
